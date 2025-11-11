@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sticky Notes Board</title>
+  <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="falling-notes-bg">
+    <div class="note" style="left: 10%; background:#fff799; animation-delay: 0s;"></div>
+    <div class="note" style="left: 25%; background:#ffd966; animation-delay: 2s;"></div>
+    <div class="note" style="left: 45%; background:#f9c74f; animation-delay: 1s;"></div>
+    <div class="note" style="left: 65%; background:#a0c4ff; animation-delay: 3s;"></div>
+    <div class="note" style="left: 80%; background:#ffb6b9; animation-delay: 4s;"></div>
+  </div>
+
+  <!-- Confirm Hide/Unhide Modal -->
+<div id="confirmModal" class="modal">
+  <div class="modal-content">
+    <p id="confirmMessage"></p>
+    <div class="modal-buttons">
+      <button id="yesBtn">Yes</button>
+      <button id="cancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+  <h1>📝 Sticky Notes Board</h1>
+
+  <form id="noteForm">
+    <textarea id="noteText" placeholder="Write your note here..."></textarea>
+    <input type="color" id="noteColor" value="#fff799">
+    <input type="datetime-local" id="noteReminder">
+    <button type="button" id="remindMeBtn">🔔 Remind Me</button>
+    <button type="button" id="addNoteBtn">➕ Add</button>
+    <button type="button" id="speakBtn">🎙️</button>
+  </form>
+
+  <div id="board"></div>
+
+  <footer>
+    <p>✨ Designed with ❤️ by <span>Keerthana</span> | Stored Locally ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

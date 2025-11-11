@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Sticky Notes Board</title>
+  <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+  
+  <div class="falling-notes">
+    <!-- Floating sticky notes -->
+    <div class="note" style="left: 10%; animation-delay: 0s; background:#fff799; transform:rotate(5deg);"></div>
+    <div class="note" style="left: 25%; animation-delay: 2s; background:#ffd966; transform:rotate(-10deg);"></div>
+    <div class="note" style="left: 40%; animation-delay: 1s; background:#f9c74f; transform:rotate(8deg);"></div>
+    <div class="note" style="left: 60%; animation-delay: 3s; background:#a0c4ff; transform:rotate(-6deg);"></div>
+    <div class="note" style="left: 80%; animation-delay: 4s; background:#ffb6b9; transform:rotate(10deg);"></div>
+  </div>
+
+  <div class="welcome-container">
+    <h1>Welcome to Sticky Notes Board</h1>
+    <p>Capture your ideas, tasks, and memories in one colorful place.</p>
+  </div>
+
+  <script>
+    // After 4 seconds, fade out and redirect
+    setTimeout(() => {
+      document.body.classList.add("fade-out");
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 2000);
+    }, 4000);
+  </script>
+</body>
+</html>
